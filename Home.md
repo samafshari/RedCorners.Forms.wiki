@@ -40,7 +40,7 @@ TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtub
 - Customizable side (you can specify which side of the screen it sticks to)
 - Swipe gestures support
 
-## TitleBar [(Read More)](TitleBar-1.md)
+## TitleBar [(Read More)](TitleBar-1)
 
 `TitleBar` is an awesome component that lets you create a title bar any way you want. It looks identical on both platform and you can customize:
 - The place of the TitleBar, i.e. Top or Bottom
