@@ -20,8 +20,7 @@ If you are in a modal page and you want to have a back button that pops the moda
 <rf:TitleBar
     Title="Explore"
     IsBackButtonVisible="True"
-    BackCommand="{Static rf:Values.PopCommand}">
-</rf:TitleBar>
+    BackCommand="{Static rf:Values.PopCommand}" />
 ```
 
 ## Properties
