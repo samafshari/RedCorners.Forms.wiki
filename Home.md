@@ -86,7 +86,9 @@ RedCorners.Forms provides `ContentPage2`, which is ContentPage on steroids. Some
 In a Xamarin.Forms solution with a Shared Project structure, install the NuGet separately on your iOS and Android projects. **Note: This is not intended to be installed on a .NET Standard Xamarin Forms project.**
 
 NuGet: [https://www.nuget.org/packages/RedCorners.Forms](https://www.nuget.org/packages/RedCorners.Forms)
+
 Sidebar Video: [https://www.youtube.com/watch?v=NPyZ_N5LcoU&feature=youtu.be](https://www.youtube.com/watch?v=NPyZ_N5LcoU&feature=youtu.be)
+
 TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtube.com/watch?v=EUuuqSCjZ_Y)
 
 ![](https://github.com/saeedafshari/RedCorners.Forms/raw/master/Screenshots/5.gif)
