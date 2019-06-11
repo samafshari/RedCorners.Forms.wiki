@@ -9,7 +9,9 @@ Sidebar Video: [https://www.youtube.com/watch?v=NPyZ_N5LcoU&feature=youtu.be](ht
 TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtube.com/watch?v=EUuuqSCjZ_Y)
 
 # Index
-
+- [Getting Started with AppBase](AppBase)
+- [TitleBar](TitleBar)
+- [A Random Demo](A-Random-Demo)
 
 # Features Summary
 - Content views and view models can know when they appear and disappear if they derive from `ContentView2` and `BindableModel`.
@@ -40,7 +42,7 @@ TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtub
 - Customizable side (you can specify which side of the screen it sticks to)
 - Swipe gestures support
 
-## TitleBar [(Read More)](TitleBar-1)
+## TitleBar [(Read More)](TitleBar)
 
 `TitleBar` is an awesome component that lets you create a title bar any way you want. It looks identical on both platform and you can customize:
 - The place of the TitleBar, i.e. Top or Bottom
@@ -62,6 +64,10 @@ TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtub
 - Can be used for any purpose which deals with selecting between multiple choices (like a radio button)
 - `TabBarItem`s can be disabled if their individual `Command` bindable properties reject `CanExecute` requests
 - Looks nice in XAML!
+
+## AppBase [(Read More)](AppBase)
+
+`AppBase` is an extended version of Xamarin.Forms' `Application` class which makes it easier to bootstrap applications.
 
 ## ContentPage2
 
