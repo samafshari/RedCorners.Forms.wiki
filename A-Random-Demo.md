@@ -1,5 +1,8 @@
 # Application2 Demo 
 
+## App.xaml
+Look here: [Application2](Application2)
+
 ## MainPage.xaml
 
 Define namespaces:
@@ -51,7 +54,7 @@ Colorful background image that goes below the status bar:
             Source="{Binding BackgroundImage}" />
 ```     
 
-Fix paddings with an ContentView2:
+Fix paddings with a ContentView2:
 ```xml
         <rf:ContentView2 FixTopPadding="True" BackgroundColor="Transparent">
 ```
@@ -215,8 +218,8 @@ namespace RedCorners.Demo.ViewModels
             set => SetProperty(ref _androidStatusBarColor, value);
         }
 
-        Sides _side = Sides.Right;
-        public Sides Side
+        SidebarSides _side = SidebarSides.Right;
+        public SidebarSides Side
         {
             get => _side;
         }
