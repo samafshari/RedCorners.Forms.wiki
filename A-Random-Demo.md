@@ -1,4 +1,4 @@
-# AppBase Demo 
+# Application2 Demo 
 
 ## MainPage.xaml
 

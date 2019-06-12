@@ -1,10 +1,10 @@
 
 # Getting Started with AppBase
-In order to properly use RedCorners.Forms, you are encourage to derive your main Application class from `RedCorners.Forms.AppBase` instead of the built-in `Application` that comes with Xamarin.Forms.
+In order to properly use RedCorners.Forms, you are encourage to derive your main Application class from `RedCorners.Forms.Application2` instead of the built-in `Application` that comes with Xamarin.Forms.
 
 ## Preparing the Application
 
-RedCorners.Forms provides its own Application base class, called `AppBase`, which is located under the `RedCorners.Forms` namespace. Modify your App to inherit from the new `AppBase` class instead of Xamarin.Forms Application:
+RedCorners.Forms provides its own Application base class, called `Application2`, which is located under the `RedCorners.Forms` namespace. Modify your App to inherit from the new `Application2` class instead of Xamarin.Forms Application:
 
 ```c#
 //App.xaml.cs
@@ -14,7 +14,7 @@ using RedCorners.Forms;
 
 namespace RedCorners.Demo
 {
-    public partial class App : AppBase
+    public partial class App : Application2
     {
         public override void InitializeSystems()
         {
@@ -33,11 +33,11 @@ namespace RedCorners.Demo
 
 If you use an App.xaml file too, you have to change the base class there as well:
 ```c#
-<rf:AppBase xmlns="http://xamarin.com/schemas/2014/forms"
+<rf:Application2 xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:rf="clr-namespace:RedCorners.Forms;assembly=RedCorners.Forms"
              x:Class="RedCorners.Demo.App">
-</rf:AppBase>
+</rf:Application2>
 ```
 
 Now if you run your application, RedCorners.Forms should boot up and launch your `Views.MainPage` Page.

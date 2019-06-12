@@ -9,7 +9,7 @@ Sidebar Video: [https://www.youtube.com/watch?v=NPyZ_N5LcoU&feature=youtu.be](ht
 TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtube.com/watch?v=EUuuqSCjZ_Y)
 
 # Index
-- [Getting Started with AppBase](AppBase)
+- [Getting Started with Application2](Application2)
 - [TitleBar](TitleBar)
 - [A Random Demo](A-Random-Demo)
 
@@ -29,7 +29,7 @@ TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtub
 - Notch padding compensation: Dynamically adjust the paddings necessary on devices with the notch.
 - `GetPage()`: An extension method which allows an `Element` to find its parent `Page`.
 - `GetAllChildren()`: An extension method which allows a `VisualElement` to find all its children recursively.
-- `AppBase`: A new Application base class for Xamarin.Forms which makes bootstrapping apps much easier.
+- `Application2`: A new Application base class for Xamarin.Forms which makes bootstrapping apps much easier.
 
 
 ## SideBar
@@ -65,9 +65,9 @@ TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtub
 - `TabBarItem`s can be disabled if their individual `Command` bindable properties reject `CanExecute` requests
 - Looks nice in XAML!
 
-## AppBase [(Read More)](AppBase)
+## Application2 [(Read More)](Application2)
 
-`AppBase` is an extended version of Xamarin.Forms' `Application` class which makes it easier to bootstrap applications.
+`Application2` is an extended version of Xamarin.Forms' `Application` class which makes it easier to bootstrap applications.
 
 ## ContentPage2
 
