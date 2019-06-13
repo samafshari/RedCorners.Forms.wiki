@@ -8,6 +8,8 @@ Sidebar Video: [https://www.youtube.com/watch?v=NPyZ_N5LcoU&feature=youtu.be](ht
 
 TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtube.com/watch?v=EUuuqSCjZ_Y)
 
+TabbedContentPage/TabBar Video: [https://www.youtube.com/watch?v=LySXGOvjoBs](https://www.youtube.com/watch?v=LySXGOvjoBs)
+
 # Index
 - [Getting Started with Application2](Application2)
 - [TitleBar](TitleBar)
