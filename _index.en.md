@@ -1,4 +1,11 @@
-# RedCorners.Forms
+---
+title: "RedCorners.Forms"
+shortTitle: "Forms"
+date: 2019-08-02T12:00:00+00:00
+icon: "ti-mobile"
+description: "RedCorners.Forms brings some neat utilities to your Xamarin.Forms projects."
+type : "pages"
+---
 
 RedCorners.Forms brings some neat utilities to your Xamarin.Forms applications.
 
@@ -10,12 +17,8 @@ TitleBar Video: [https://www.youtube.com/watch?v=EUuuqSCjZ_Y](https://www.youtub
 
 TabbedContentPage/TabBar Video: [https://www.youtube.com/watch?v=LySXGOvjoBs](https://www.youtube.com/watch?v=LySXGOvjoBs)
 
-# Index
-- [Getting Started with Application2](Application2)
-- [TitleBar](TitleBar)
-- [A Random Demo](A-Random-Demo)
+## Features Summary
 
-# Features Summary
 - Content views and view models can know when they appear and disappear if they derive from `ContentView2` and `BindableModel`.
 - `MessagingCenter` on steroids: Extension methods to easily define messages on `Enums` and `string`s with a very simple and intuitive syntax.
 - `UpdateProperties()`: Signal the update of all of a view model's properties.
@@ -34,7 +37,7 @@ TabbedContentPage/TabBar Video: [https://www.youtube.com/watch?v=LySXGOvjoBs](ht
 - `Application2`: A new Application base class for Xamarin.Forms which makes bootstrapping apps much easier.
 
 
-## SideBar
+### SideBar
 
 `SideBar` is a powerful SideBar with the following features:
 - Customizable width as a GridLength. Supports Star values (i.e. width proportional to the screen size) as well as absolute values.
@@ -44,7 +47,7 @@ TabbedContentPage/TabBar Video: [https://www.youtube.com/watch?v=LySXGOvjoBs](ht
 - Customizable side (you can specify which side of the screen it sticks to)
 - Swipe gestures support
 
-## TitleBar [(Read More)](TitleBar)
+### TitleBar [(Read More)](titlebar)
 
 `TitleBar` is an awesome component that lets you create a title bar any way you want. It looks identical on both platform and you can customize:
 - The place of the TitleBar, i.e. Top or Bottom
@@ -56,7 +59,7 @@ TabbedContentPage/TabBar Video: [https://www.youtube.com/watch?v=LySXGOvjoBs](ht
 - Title text
 - Height
 
-## TabBar
+### TabBar
 
 `TabBar` is a very flexible custom tab bar with the following features:
 - Choose between the three button styles of `Image` only, `Text` only, and `ImageText`
@@ -67,11 +70,11 @@ TabbedContentPage/TabBar Video: [https://www.youtube.com/watch?v=LySXGOvjoBs](ht
 - `TabBarItem`s can be disabled if their individual `Command` bindable properties reject `CanExecute` requests
 - Looks nice in XAML!
 
-## Application2 [(Read More)](Application2)
+### Application2 [(Read More)](application2)
 
 `Application2` is an extended version of Xamarin.Forms' `Application` class which makes it easier to bootstrap applications.
 
-## ContentPage2
+### ContentPage2
 
 RedCorners.Forms provides `ContentPage2`, which is ContentPage on steroids. Some of its notable features are:
 - Fixing the paddings on iPhone X series
@@ -80,31 +83,31 @@ RedCorners.Forms provides `ContentPage2`, which is ContentPage on steroids. Some
 - Bindable properties for changing Android's status bar color, and paddings
 - Letting `BindableModel` contexts know when the page appears and disappears
 
-## ContentView2
+### ContentView2
 
 `ContentView2` is like `ContentPage2`, but is based on a `ContentView` instead. It offers properties that fix the paddings on iPhone X series.
 
-## BindableModel
+### BindableModel
 
 `BindableModel` is intended to be used as the base class for view models. When used with `ContentPage2` and `ContentView2` it gains the power to know when its views and pages appear and disappear.
 
-## PageCommand
+### PageCommand
 
 `PageCommand` is a `Command` that when executed, it can show a page or activate a new one based on a supplied type.
 
-## PopCommand
+### PopCommand
 
 `PopCommand` is a `Command` that dismisses the current popup page.
 
-# Getting Started
+## Getting Started
 
 ![](https://github.com/saeedafshari/RedCorners.Forms/raw/master/Screenshots/5.gif)
 ![](https://github.com/saeedafshari/RedCorners.Forms/raw/master/Screenshots/AnimatedTitleBar.gif)
 
-## Installing the NuGet
+### Installing the NuGet
 
 In a Xamarin.Forms solution with a Shared Project structure, install the NuGet separately on your iOS and Android projects. **Note: This is not intended to be installed on a .NET Standard Xamarin Forms project.**
 
-## Demo Project
+### Demo Project
 
 To have a quick demo of the project, run the `RedCorners.Demo.iOS` or `RedCorners.Demo.Android` projects from the `RedCorners.Forms.sln` solution.

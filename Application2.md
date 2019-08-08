@@ -1,6 +1,10 @@
+---
+title: "Application2"
+weight: -1
+date: 2019-07-28T17:17:27+02:00
+---
 
-# Getting Started with AppBase
-In order to properly use RedCorners.Forms, you are encourage to derive your main Application class from `RedCorners.Forms.Application2` instead of the built-in `Application` that comes with Xamarin.Forms.
+In order to properly use RedCorners.Forms, you are encouraged to derive your main Application class from `RedCorners.Forms.Application2` instead of the built-in `Application` that comes with Xamarin.Forms.
 
 ## Preparing the Application
 

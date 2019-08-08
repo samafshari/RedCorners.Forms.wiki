@@ -1,4 +1,8 @@
-# Application2 Demo 
+---
+title: "Application2 Demo"
+date: 2019-07-28T17:17:27+02:00
+weight: 10
+---
 
 ## App.xaml
 Look here: [Application2](Application2)
