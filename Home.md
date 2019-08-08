@@ -1,1 +1,1 @@
-Welcome to the RedCorners.Forms wiki!
+To browse the up to date documentation, [visit RedCorners.com/forms](https://redcorners.com/forms)
